@@ -1,0 +1,13 @@
+{
+  "name": "instasent",
+  "displayName": "Instasent Platform",
+  "description": "Customer data platform for SMS and RCS marketing: audience, segments, campaigns, flows and reports.",
+  "author": {
+    "name": "Instasent"
+  },
+  "homepage": "https://docs.instasent.com/platform/en/developers-and-apps/connect-your-ai/",
+  "repository": "https://github.com/instasent/instasent-cdp-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["sms", "rcs", "cdp", "marketing"]
+}

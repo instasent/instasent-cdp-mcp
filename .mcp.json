@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "instasent": {
+      "type": "http",
+      "url": "https://mcp.instasent.com/platform"
+    }
+  }
+}
