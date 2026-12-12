@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.instasent/platform",
-  "title": "Instasent Platform",
-  "description": "Customer data platform for SMS and RCS marketing: audience, segments, campaigns, flows and reports.",
-  "version": "4.25.0",
+  "title": "Instasent",
+  "description": "Your RCS, SMS and WhatsApp strategy, ready from any AI assistant via MCP.",
+  "version": "4.25.1",
   "websiteUrl": "https://docs.instasent.com/platform/en/developers-and-apps/connect-your-ai/",
   "repository": {
     "url": "https://github.com/instasent/instasent-cdp-mcp",
