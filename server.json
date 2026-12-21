@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.instasent/platform",
-  "title": "Instasent",
-  "description": "Your RCS, SMS and WhatsApp strategy, ready from any AI assistant via MCP.",
+  "title": "Instasent Platform",
+  "description": "Customer data platform for RCS and SMS marketing: audience, segments, campaigns, flows and reports.",
   "version": "4.25.1",
   "websiteUrl": "https://docs.instasent.com/platform/en/developers-and-apps/connect-your-ai/",
   "repository": {
@@ -11,9 +11,9 @@
   },
   "icons": [
     {
-      "src": "https://docs.instasent.com/instasent-logo-isotipo.svg",
-      "mimeType": "image/svg+xml",
-      "sizes": ["any"]
+      "src": "https://www.instasent.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
     }
   ],
   "remotes": [
