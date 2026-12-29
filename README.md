@@ -2,9 +2,9 @@
 
 <img src="assets/logo.svg" alt="Instasent" width="64" align="right">
 
-The official MCP server of [Instasent](https://www.instasent.com) Platform, a customer data platform for
-SMS and RCS marketing. Connect the assistant you already use to your Instasent project and work with your
-audience, segments, campaigns, flows and reports in plain language.
+The official MCP server of [Instasent](https://www.instasent.com) Platform. Messaging infrastructure for
+marketing: RCS and SMS campaigns, flows and audiences for AI agents. Connect the assistant you already use to
+your Instasent project and work with your audience, segments, campaigns, flows and reports in plain language.
 
 This is a **remote server** hosted by Instasent. There is nothing to install or run: you add its URL to
 your MCP client and log in with your Instasent account. This repository holds its public listing
@@ -70,7 +70,7 @@ The tools your assistant sees depend on the permissions you approve when you con
 - **Project and audience**: project setup and brand, attributes and event types, audience overview,
   contact counts and search, attribute coverage, event volumes and journeys.
 - **Segments**: list, inspect and see where a segment is used; save new segments and edit them.
-- **Campaigns**: list and read SMS and RCS campaigns; create drafts, edit, estimate and delete them.
+- **Campaigns**: list and read RCS and SMS campaigns; create drafts, edit, estimate and delete them.
 - **Flows (automations)**: list and read flows and templates; create and edit flows as drafts.
 - **Senders and readiness**: senders, registration checklists, channel and project readiness.
 - **Reports**: reports, time series and comparisons.

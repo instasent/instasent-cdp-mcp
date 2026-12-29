@@ -1,7 +1,7 @@
 {
   "name": "instasent",
   "displayName": "Instasent",
-  "description": "Customer data platform for RCS and SMS marketing: audience, segments, campaigns, flows and reports.",
+  "description": "Messaging infrastructure for marketing: RCS and SMS campaigns, flows and audiences for AI agents.",
   "author": {
     "name": "Instasent"
   },
